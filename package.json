@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/Jamesernator/origami-design-index#readme",
   "dependencies": {
-    "js-yaml": "^3.14.0"
+    "js-yaml": "^4.1.1"
   }
 }
